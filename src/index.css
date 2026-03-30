@@ -1,0 +1,90 @@
+body{
+  margin:0;
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  background-color:beige;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+table{
+  width:500px;
+  border-collapse:separate;
+  text-align:center;
+  border-spacing: 0 2px;
+  box-shadow:0 2px 6px rgb(0,0,0,0.2);
+  border-radius:6px;
+
+}
+
+th, td{
+  padding:8px;
+  background-color: white;
+
+}
+
+tr {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+tr:hover{
+   transform: translateY(-2px);
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+   
+}
+
+
+caption {
+  border:1px solid;
+  border-bottom: none;
+  background-color:rgb(77, 142, 212);
+  color:white;
+  font-size:18px;
+  padding:8px;
+  border-radius: 3px;
+}
+
+tr button{
+  background-color:rgb(77, 142, 212);
+  color:white;
+  border:none;
+  width:70px;
+  height:20px;
+  font-weight:bold;
+}
+
+tr button:hover {
+   transform: translate3d(1px,2px,2px );
+   transition: 0.3s ease;
+}
+
+.heading{
+  text-align:center;
+}
+
+.hr{
+  margin-top:30px
+}
+
+.select-course{
+  background-color:rgb(193, 187, 187);
+  margin-top:20px;
+  color:black;
+  border:none;
+}
+
+.removeBtn{
+  background-color: red;
+  height:22px;
+  border-radius:3px;
+}
+
+.checkoutBtn{
+  width:80%;
+  height:35px;
+  font-size:15px;
+  background-color: green;
+  border-radius: 5px;
+
+}
